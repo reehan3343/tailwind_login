@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-[20px]">
+    <!-- Login Start -->
+    <section class="login lg:py-[100px] md:py-[60px] py-[38px]">
+        <form class="lg:p-[50px] md:p-[40px] p-[30px] rounded-3xl shadow-[0_0_18px_0_rgba(0,0,0,0.20)] max-w-[500px] mx-auto">
+            <h1 class="text-center font-bold text-3xl italic mb-9">Login</h1>
+            <div class="input_group mb-5">
+                <label class="text-zinc-500 block mb-1">Username or Email</label>
+                <input type="text" class="border-2 rounded w-[100%] py-2 px-3 border-zinc-300">
+            </div>
+            <div class="input_group mb-2">
+                <label class="text-zinc-500 block mb-1">Password</label>
+                <input type="password" class="border-2 rounded w-[100%] py-2 px-3 border-zinc-300">
+            </div>
+            <a href="#" class="block no-underline text-indigo-400 duration-300 hover:text-indigo-600 mb-9">Forgotten Password?</a>
+            <div class="lg:flex md:flex justify-between items-center">
+                <div class="checkbox mt-5">
+                    <input type="checkbox" id="remember" name="remember" class="inline-block cursor-pointer" value="Boat">
+                    <label for="remember" class="text-zinc-500 inline-block cursor-pointer"> Remember Me</label><br><br>
+                </div>
+                <button
+                    class="bg-indigo-400 text-gray-50 font-bold rounded py-2 lg:max-w-[200px] md:max-w-[200px] max-w-[100%] w-[100%] duration-300 hover:bg-indigo-600 cursor-pointer">LOG
+                    IN</button>
+            </div>
+        </form>
+    </section>
+    <!-- Login End -->
+</body>
+</html>
+# tailwind_login
